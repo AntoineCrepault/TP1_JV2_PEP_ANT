@@ -1,0 +1,17 @@
+Gamepad                                 Clavier-Souris
+-------                                 --------------
+
+Mouvement: Joystick gauche              Mouvement: WASD
+Caméra: Joystick droit                  Caméra: Souris
+Saut: Bouton sud                        Saut: Spacebar
+Tir de bullets: Gâchette droite         Tir de bullets: Click-gauche
+Tir de missiles: Gâchette gauche        Tir de missiles: Click-droit
+Cheat mode (On/Off): start              Cheat mode (On/Off): F1
+Sortir du jeu: select         		Sortir du jeu: Escape
+
+
+CHEAT MODE
+----------
+- Les Spawners sont détruits en un coup
+- Les aliens ont une chance sur deux de laisser tomber un power-up (au lieu de 1 sur 15)
+- Les tirs font 5 fois plus de dommages au robot.
