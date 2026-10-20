@@ -6,13 +6,14 @@ public abstract class Projectile : MonoBehaviour
     Rigidbody rb;
     [SerializeField] private float shootingForce = 2f;
 
-    void Start()
+    void Awake()
     {
-        rb  = this.GetComponent<Rigidbody>();
+        rb = GetComponent<Rigidbody>();
     }
+
     public void Shoot(Transform shooterTransform)
     {
-        transform.SetPositionAndRotation(shooterTransform.position, shooterTransform.rotation);
+        transform.SetLocalPositionAndRotation(shooterTransform.position, shooterTransform.rotation);
         gameObject.SetActive(true);
 
         rb.linearVelocity = Vector3.zero;
