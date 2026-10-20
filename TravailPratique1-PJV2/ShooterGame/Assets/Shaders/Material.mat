@@ -30,15 +30,16 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
-    - _BUILTIN_QueueControl: 1
-    - _BUILTIN_QueueOffset: 50
-    - _Dissolve: 2
-    - _Scale: 3.5
+    - _BUILTIN_QueueControl: -1
+    - _BUILTIN_QueueOffset: 0
+    - _Dissolve: 0
+    - _Scale: 1
     - _Speed: 0.5
-    - _TwirlStrenght: 27.5
+    - _TwirlStrenght: 10
     m_Colors:
-    - _Color: {r: 1.6863667, g: 6.5832653, b: 17.024273, a: 0}
+    - _Color: {r: 0.07600433, g: 0.027874678, b: 0.16981131, a: 0}
   m_BuildTextureStacks: []
+  m_AllowLocking: 1
 --- !u!114 &6401402377391074401
 MonoBehaviour:
   m_ObjectHideFlags: 11
