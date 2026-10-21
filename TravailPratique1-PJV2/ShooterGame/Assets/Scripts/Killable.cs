@@ -13,6 +13,11 @@ public class Killable : MonoBehaviour
         isDying = false;
     }
 
+    public virtual void Update()
+    {
+        CheckDeath();
+    }
+
     public void TakeDamage(int damage)
     {
         if (isDying || damage <= 0) return;
@@ -34,7 +39,7 @@ public class Killable : MonoBehaviour
         OnDeath();
     }
 
-    public void kill()
+    public void Kill()
     {
         life = 0;
     }
@@ -42,5 +47,12 @@ public class Killable : MonoBehaviour
     protected virtual void OnDeath()
     {
         gameObject.SetActive(false);
+    }
+
+    public void GainHealth(int health)
+    {
+        if (isDying || health >= 0) return;
+
+        life += health;
     }
 }
