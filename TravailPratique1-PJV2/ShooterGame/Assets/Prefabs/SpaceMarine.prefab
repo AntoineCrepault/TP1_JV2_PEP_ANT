@@ -2112,8 +2112,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
   speed: 20
-  mainCamera: {fileID: 7398427695757318708, guid: 38888d0193f70f4478b5d6de85e0311a,
-    type: 3}
+  mainCamera: {fileID: 0}
   MAX_JUMPS: 1
 --- !u!1 &3802288764080375219
 GameObject:
