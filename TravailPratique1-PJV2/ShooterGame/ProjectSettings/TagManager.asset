@@ -5,17 +5,18 @@ TagManager:
   serializedVersion: 3
   tags:
   - Floor
+  - Bullet
   layers:
   - Default
   - TransparentFX
   - Ignore Raycast
-  - 
+  - Player
   - Water
   - UI
   - Floor
-  - 
-  - 
-  - 
+  - Portal
+  - Alien
+  - Bullet
   - 
   - 
   - 

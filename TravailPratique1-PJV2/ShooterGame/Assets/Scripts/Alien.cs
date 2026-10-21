@@ -1,46 +1,80 @@
 using UnityEngine;
 using UnityEngine.AI;
-using static UnityEngine.GraphicsBuffer;
+using System.Collections;
 
-public class Alien : MonoBehaviour
+public class Alien : Killable
 {
-    GameObject goal;
-    [SerializeField] Killable killable;
     [SerializeField] float speed = 3f;
-
+    [SerializeField] ParticleSystem deathParticle;
+    GameObject body;
     NavMeshAgent agent;
+    Rigidbody rb;
+    GameObject goal;
+    Collider collider;
     bool isSpawning;
-
     float zigzagFrequency;
+
+
+    IEnumerator DeathEffect()
+    {
+        StopPhysics();
+        body.SetActive(false);
+        agent.enabled = false;
+        collider.enabled = false;
+
+        deathParticle.gameObject.SetActive(true);
+        deathParticle.Play();
+
+        while (deathParticle.IsAlive(true))
+            yield return null;
+
+        gameObject.SetActive(false);
+    }
+
 
     void Awake()
     {
-        goal = GameObject.Find("SpaceMarine");
+        rb = GetComponent<Rigidbody>();
+        collider = GetComponent<Collider>();
         agent = GetComponent<NavMeshAgent>();
+        body = transform.Find("Body").gameObject;
     }
 
-    void OnEnable()
+    protected override void OnEnable()
     {
-        isSpawning = true;
+        base.OnEnable();
+
+        body.SetActive(true);
+        collider.enabled = true;
+        goal = GameObject.Find("SpaceMarine");
+
+        StopPhysics();
+
+        deathParticle.gameObject.SetActive(false);
         zigzagFrequency = Random.Range(2.3f, 4.8f);
         agent.enabled = false;
+        isSpawning = true;
 
         if (goal != null)
-        {
             transform.LookAt(GetGoalDirection());
-        }
     }
 
     void Update()
     {
-        if (goal == null)
-            return;
+        CheckDeath();
 
-        if (isSpawning)
+        if(isDying)
+        {
+            StopPhysics();
             return;
+        }
+
+        if (goal == null || isSpawning) return;
 
         manageNavMesh();
+
         Vector3 target = CalculateZigzagTarget();
+
         Move(target);
     }
 
@@ -49,6 +83,14 @@ public class Alien : MonoBehaviour
         if (isSpawning && collision.gameObject.CompareTag("Floor"))
         {
             isSpawning = false;
+        }
+        if (collision.gameObject.CompareTag("Bullet"))
+        {
+            hit(collision.gameObject);
+        }
+        if (collision.gameObject.CompareTag("Player"))
+        {
+            kill();
         }
     }
 
@@ -98,8 +140,19 @@ public class Alien : MonoBehaviour
         return target;
     }
 
-    void hit()
+    void hit(GameObject gameObject)
     {
-        killable.TakeDamage(1);
+        Bullet bullet = gameObject.GetComponent<Bullet>();
+        TakeDamage(bullet.getDamage());
+    }
+    protected override void OnDeath()
+    {
+        StartCoroutine(DeathEffect());
+    }
+
+    void StopPhysics()
+    {
+        rb.linearVelocity = Vector3.zero;
+        rb.angularVelocity = Vector3.zero;
     }
 }

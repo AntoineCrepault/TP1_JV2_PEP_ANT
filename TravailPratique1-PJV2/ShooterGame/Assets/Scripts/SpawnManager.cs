@@ -43,8 +43,7 @@ public class SpawnManager : MonoBehaviour
     {
         Portal portal = GetRandomPortal();
 
-        if (!portal)
-            return;
+        if (!portal) return;
 
         foreach (Alien alien in aliens)
         {
@@ -53,7 +52,7 @@ public class SpawnManager : MonoBehaviour
                 alien.transform.position = portal.transform.position;
                 alien.gameObject.SetActive(true);
 
-                alienSpawns++;
+                alienSpawns++; 
                 return;
             }
         }

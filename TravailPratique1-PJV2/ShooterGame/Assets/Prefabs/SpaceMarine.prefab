@@ -9,7 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8074053367127896247}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Foot IK.L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -41,7 +41,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1858735325575761161}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Foot.L_end
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -74,7 +74,7 @@ GameObject:
   - component: {fileID: 6774688937927734887}
   - component: {fileID: 5615628500365629441}
   - component: {fileID: 4042375273658351566}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: head inside bottom
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -162,7 +162,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2480791175558204175}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: World Centre
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -195,7 +195,7 @@ GameObject:
   - component: {fileID: 7114434031417988322}
   - component: {fileID: 8199644846298360611}
   - component: {fileID: 8438837154059482731}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Kneepad.001
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -283,7 +283,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 394037413535361397}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Forearm.L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -318,7 +318,7 @@ GameObject:
   - component: {fileID: 6134554534328776212}
   - component: {fileID: 3187292632603475116}
   - component: {fileID: 7993763810682788618}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Shoulder
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -408,7 +408,7 @@ GameObject:
   - component: {fileID: 5573256372326916932}
   - component: {fileID: 8616550757275679493}
   - component: {fileID: 7504978023490185148}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Calf.001
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -499,7 +499,7 @@ GameObject:
   - component: {fileID: 1473261877545250098}
   - component: {fileID: 7784611845323856177}
   - component: {fileID: 1061599777968549767}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Forearm.001
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -589,7 +589,7 @@ GameObject:
   - component: {fileID: 4795821523812428213}
   - component: {fileID: 1073265486481585593}
   - component: {fileID: 3793164611865202366}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Cube.001
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -679,7 +679,7 @@ GameObject:
   - component: {fileID: 4063044162307052555}
   - component: {fileID: 4932053941865836509}
   - component: {fileID: 9196195462527179256}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Eyebrow
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -770,7 +770,7 @@ GameObject:
   - component: {fileID: 1929830588984821673}
   - component: {fileID: 4075152638918870502}
   - component: {fileID: 3694983518426029280}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Eyebrow.001
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -859,7 +859,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1852528982266346469}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: World Centre
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -890,7 +890,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 752461720471800559}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Elbow.R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -924,7 +924,7 @@ GameObject:
   - component: {fileID: 6085777943163690191}
   - component: {fileID: 525932163899075319}
   - component: {fileID: 4690271170519783310}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Kneepad
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1014,7 +1014,7 @@ GameObject:
   - component: {fileID: 4717947764776033844}
   - component: {fileID: 7961529848291466843}
   - component: {fileID: 90689726347734193}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Foot.001
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1105,7 +1105,7 @@ GameObject:
   - component: {fileID: 7134641505391751579}
   - component: {fileID: 2208043079225534290}
   - component: {fileID: 2355563707804645330}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: cutter 1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1199,6 +1199,7 @@ MonoBehaviour:
   BULLET_AMOUNT: 180
   bulletPrefab: {fileID: 3103319405633509068, guid: 8bbb76467fcd6114abd54c48fc68966e,
     type: 3}
+  fireRate: 0.1
 --- !u!1 &2266741713821362392
 GameObject:
   m_ObjectHideFlags: 0
@@ -1210,7 +1211,7 @@ GameObject:
   - component: {fileID: 4757699556199249303}
   - component: {fileID: 5486588171694489771}
   - component: {fileID: 950483283391324478}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Chest
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1299,7 +1300,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7763245606827397744}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Gun.001
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1331,7 +1332,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 908735043854556587}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Knee.L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1365,7 +1366,7 @@ GameObject:
   - component: {fileID: 5308122441894597629}
   - component: {fileID: 3736795935009057076}
   - component: {fileID: 6380808884655171784}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Forearm
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1453,7 +1454,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5664811825289070986}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Elbow.L_end
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1486,7 +1487,7 @@ GameObject:
   - component: {fileID: 8906929497451693078}
   - component: {fileID: 8504475500776187538}
   - component: {fileID: 7877341210305951632}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Cube.004
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1574,7 +1575,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1256543091197898658}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Thigh.R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1609,7 +1610,7 @@ GameObject:
   - component: {fileID: 7102438341496591993}
   - component: {fileID: 4668325446506725873}
   - component: {fileID: 1978787347092191890}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Hand.R 1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1700,7 +1701,7 @@ GameObject:
   - component: {fileID: 5188502359661981716}
   - component: {fileID: 3114904900638803465}
   - component: {fileID: 3272844672805110346}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Gun end
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1788,7 +1789,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1771973463359562501}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Elbow.L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1820,7 +1821,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7830967140896173835}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Shoulder.R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1855,7 +1856,7 @@ GameObject:
   - component: {fileID: 5144975535404944374}
   - component: {fileID: 1764290324771756643}
   - component: {fileID: 1965585928950791641}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Mouthpiece
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1945,7 +1946,7 @@ GameObject:
   - component: {fileID: 5852986112295235358}
   - component: {fileID: 7366043040355062651}
   - component: {fileID: 6513294749130560861}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Gun
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2040,7 +2041,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4346800484428183476}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Forearm.R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2075,7 +2076,7 @@ GameObject:
   - component: {fileID: 6655257466446261712}
   - component: {fileID: 4053650006256478307}
   - component: {fileID: 2812495016162226509}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Eyebrow under.001
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2163,7 +2164,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8084838423517584099}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Hand.R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2198,7 +2199,7 @@ GameObject:
   - component: {fileID: 554374087679675032}
   - component: {fileID: 7988240877516198100}
   - component: {fileID: 2838313246986598498}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Calf
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2289,7 +2290,7 @@ GameObject:
   - component: {fileID: 8831991727289799548}
   - component: {fileID: 1356572735628098486}
   - component: {fileID: 5025340450737140923}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Cube.002
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2377,7 +2378,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7608219759050722432}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Thigh.L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2412,7 +2413,7 @@ GameObject:
   - component: {fileID: 1171638985445679788}
   - component: {fileID: 1845975950419538856}
   - component: {fileID: 3968229451074684837}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Cube.003
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2500,7 +2501,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4145580667348441163}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Calf.R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2533,7 +2534,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4006657540553475189}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Torso
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2567,7 +2568,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1201880231671767210}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Spring Attachment Point
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2599,7 +2600,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1501646973546550061}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Head
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2632,7 +2633,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 9162896324803179265}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Hand.L_end
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2665,7 +2666,7 @@ GameObject:
   - component: {fileID: 7125033459138575920}
   - component: {fileID: 8038972342336727561}
   - component: {fileID: 2558246239917459096}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Upper Arm.001
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2756,7 +2757,7 @@ GameObject:
   - component: {fileID: 8582040707589961328}
   - component: {fileID: 6797361061869891591}
   - component: {fileID: 1528137204346751120}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Shoulder.001
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2844,7 +2845,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5153669785528852405}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Hand.R_end
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2875,7 +2876,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7003683230801038432}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Foot IK.R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2907,7 +2908,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 917027804911261657}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Hand.L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2942,7 +2943,7 @@ GameObject:
   - component: {fileID: 2231108618669680868}
   - component: {fileID: 3937926926513997912}
   - component: {fileID: 6584489294591018208}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Chin Guard
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3032,7 +3033,7 @@ GameObject:
   - component: {fileID: 1622312187533241065}
   - component: {fileID: 2139460881584354931}
   - component: {fileID: 3118390060090960735}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Neck Post
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3122,7 +3123,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6714391066796719462}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Shoulder.L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3157,7 +3158,7 @@ GameObject:
   - component: {fileID: 4571964524639357311}
   - component: {fileID: 1937755125371104628}
   - component: {fileID: 4411672362448258186}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Foot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3245,7 +3246,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6137213596702263090}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Knee.R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3277,7 +3278,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4521483344491631255}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Knee.R_end
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3310,7 +3311,7 @@ GameObject:
   - component: {fileID: 4095690700034024243}
   - component: {fileID: 5974680486978895698}
   - component: {fileID: 7352930741122040772}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: mohawk
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3400,7 +3401,7 @@ GameObject:
   - component: {fileID: 736709515433405432}
   - component: {fileID: 5990510001969131096}
   - component: {fileID: 5960988024508899202}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Cheek detail
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3488,7 +3489,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3737604748319962809}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Hips
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3524,7 +3525,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2322250504191440892}
   - component: {fileID: 2855366813763391360}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: BobbleMarine-Body
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3581,7 +3582,7 @@ GameObject:
   - component: {fileID: 8527535122130349967}
   - component: {fileID: 6332859205414692907}
   - component: {fileID: 4535332896651521595}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Hand.L 1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3671,7 +3672,7 @@ GameObject:
   - component: {fileID: 5840896390388055752}
   - component: {fileID: 2892209470900177699}
   - component: {fileID: 1793075632078713763}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Thigh.001
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3761,7 +3762,7 @@ GameObject:
   - component: {fileID: 3170946266016269901}
   - component: {fileID: 6856974935569005497}
   - component: {fileID: 7154111152805597754}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: SpaceMarine
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3833,7 +3834,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1984509831421287585}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Master Control
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3865,7 +3866,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1172159173925479417}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Foot.L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3900,7 +3901,7 @@ GameObject:
   - component: {fileID: 8245623240779520977}
   - component: {fileID: 3689763001586594198}
   - component: {fileID: 1596841112849440591}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Upper Arm
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3989,7 +3990,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7572295002748655064}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Foot.R_end
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4022,7 +4023,7 @@ GameObject:
   - component: {fileID: 2411471893345667998}
   - component: {fileID: 2589872887502389978}
   - component: {fileID: 8914191706939756339}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Abdomen
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4115,7 +4116,7 @@ GameObject:
   - component: {fileID: 7473875156349267661}
   - component: {fileID: 3500999328390948223}
   - component: {fileID: 3227395407618537108}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Eyebrow under
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4203,7 +4204,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8364093426628275311}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Calf.R_end
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4236,7 +4237,7 @@ GameObject:
   - component: {fileID: 34111650465704851}
   - component: {fileID: 1949400865664939174}
   - component: {fileID: 251672139129718005}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Helmet
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4330,7 +4331,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5122929099602060420}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: BobbleMarine-Head
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4365,7 +4366,7 @@ GameObject:
   - component: {fileID: 6688423852390168852}
   - component: {fileID: 7820692254297189866}
   - component: {fileID: 3451655050210057866}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Thigh.L 1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4455,7 +4456,7 @@ GameObject:
   - component: {fileID: 9026298862078878354}
   - component: {fileID: 853814765888073614}
   - component: {fileID: 7190657982939662927}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Hips 1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4543,7 +4544,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1693300116160172277}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Hand IK.R_end
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4574,7 +4575,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6190621327402807549}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Calf.L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4609,7 +4610,7 @@ GameObject:
   - component: {fileID: 3290704826948674827}
   - component: {fileID: 4541623155635338478}
   - component: {fileID: 8498800061457905192}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Backpack
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4698,7 +4699,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7825240962129118220}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Knee.L_end
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4729,7 +4730,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2448787020882275329}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Foot.R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4762,7 +4763,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4338312442366472807}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Armature
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4802,7 +4803,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7759923290023610817}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Calf.L_end
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4833,7 +4834,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6318267292202404247}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Hand IK.L_end
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4866,7 +4867,7 @@ GameObject:
   - component: {fileID: 8965950656294047014}
   - component: {fileID: 7754945992193244392}
   - component: {fileID: 5357641241587687746}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Cylinder.001
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4955,7 +4956,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 593375735852809884}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Hand IK.L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4987,7 +4988,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1130058448074911555}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Elbow.R_end
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5018,7 +5019,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3777531097382303407}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Hand IK.R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
