@@ -80,10 +80,6 @@ public class Alien : Killable
 
     void OnCollisionEnter(Collision collision)
     {
-        if (isSpawning && collision.gameObject.CompareTag("Floor"))
-        {
-            isSpawning = false;
-        }
         if (collision.gameObject.CompareTag("Bullet"))
         {
             hit(collision.gameObject);
@@ -91,6 +87,14 @@ public class Alien : Killable
         if (collision.gameObject.CompareTag("Player"))
         {
             kill();
+        }
+    }
+
+    private void OnTriggerEnter(Collider other)
+    {
+        if (isSpawning && other.gameObject.CompareTag("Floor"))
+        {
+            isSpawning = false;
         }
     }
 
