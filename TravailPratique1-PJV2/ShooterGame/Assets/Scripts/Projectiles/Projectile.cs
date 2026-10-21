@@ -3,7 +3,7 @@ using UnityEngine.Audio;
 
 public abstract class Projectile : MonoBehaviour
 {
-    Rigidbody rb;
+    protected Rigidbody rb;
     [SerializeField] private float shootingForce = 2f;
 
     void Awake()

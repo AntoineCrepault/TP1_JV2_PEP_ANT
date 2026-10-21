@@ -5,31 +5,42 @@ public class Killable : MonoBehaviour
     [SerializeField] int startingLife = 1;
     [SerializeField] private int life;
 
-    void OnEnable()
+    protected bool isDying;
+
+    protected virtual void OnEnable()
     {
         life = startingLife;
-    }
-
-    public void Update()
-    {
-        CheckDeath();
+        isDying = false;
     }
 
     public void TakeDamage(int damage)
     {
-        if (life <= 0 || damage <= 0) return;
+        if (isDying || damage <= 0) return;
 
         life -= damage;
-    }
-
-    public void Die()
-    {
-        gameObject.SetActive(false);
     }
 
     public void CheckDeath()
     {
         if (life <= 0)
             Die();
+    }
+
+    public void Die()
+    {
+        if (isDying) return;
+
+        isDying = true;
+        OnDeath();
+    }
+
+    public void kill()
+    {
+        life = 0;
+    }
+
+    protected virtual void OnDeath()
+    {
+        gameObject.SetActive(false);
     }
 }
