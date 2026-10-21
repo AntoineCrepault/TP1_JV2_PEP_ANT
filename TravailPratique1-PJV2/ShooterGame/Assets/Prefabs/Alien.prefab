@@ -218,7 +218,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 7731791839521410084}
-  - {fileID: 1391232122275772747}
+  - {fileID: 4585355280981572146}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &-3894384648060512565
@@ -236,7 +236,7 @@ MonoBehaviour:
   startingLife: 1
   life: 0
   speed: 35
-  deathParticle: {fileID: 2663928057516803762}
+  deathParticle: {fileID: 582369663971640779}
 --- !u!23 &6241745564074461702
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -1772,7 +1772,7 @@ Transform:
   - {fileID: 5098723525359377768}
   m_Father: {fileID: 7731791839521410084}
   m_LocalEulerAnglesHint: {x: -99.203, y: 0, z: 0}
---- !u!1001 &2004823826829394031
+--- !u!1001 &3980692572919415574
 PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
@@ -1783,17 +1783,17 @@ PrefabInstance:
     - target: {fileID: 620430877334960420, guid: 8cbe0cf752973f24cb93ccf3227000a0,
         type: 3}
       propertyPath: m_LocalPosition.x
-      value: 1.8889599
+      value: 2.3758907
       objectReference: {fileID: 0}
     - target: {fileID: 620430877334960420, guid: 8cbe0cf752973f24cb93ccf3227000a0,
         type: 3}
       propertyPath: m_LocalPosition.y
-      value: 1.5000501
+      value: 0.2775402
       objectReference: {fileID: 0}
     - target: {fileID: 620430877334960420, guid: 8cbe0cf752973f24cb93ccf3227000a0,
         type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0.65702057
+      value: 0.72673035
       objectReference: {fileID: 0}
     - target: {fileID: 620430877334960420, guid: 8cbe0cf752973f24cb93ccf3227000a0,
         type: 3}
@@ -1833,22 +1833,22 @@ PrefabInstance:
     - target: {fileID: 5273346182200336285, guid: 8cbe0cf752973f24cb93ccf3227000a0,
         type: 3}
       propertyPath: m_Name
-      value: Explosion
+      value: AlienExplosion
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 8cbe0cf752973f24cb93ccf3227000a0, type: 3}
---- !u!4 &1391232122275772747 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 620430877334960420, guid: 8cbe0cf752973f24cb93ccf3227000a0,
-    type: 3}
-  m_PrefabInstance: {fileID: 2004823826829394031}
-  m_PrefabAsset: {fileID: 0}
---- !u!198 &2663928057516803762 stripped
+--- !u!198 &582369663971640779 stripped
 ParticleSystem:
   m_CorrespondingSourceObject: {fileID: 4551657984683116253, guid: 8cbe0cf752973f24cb93ccf3227000a0,
     type: 3}
-  m_PrefabInstance: {fileID: 2004823826829394031}
+  m_PrefabInstance: {fileID: 3980692572919415574}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &4585355280981572146 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 620430877334960420, guid: 8cbe0cf752973f24cb93ccf3227000a0,
+    type: 3}
+  m_PrefabInstance: {fileID: 3980692572919415574}
   m_PrefabAsset: {fileID: 0}

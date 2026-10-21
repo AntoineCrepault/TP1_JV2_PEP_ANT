@@ -5,6 +5,7 @@ public abstract class Projectile : MonoBehaviour
 {
     protected Rigidbody rb;
     [SerializeField] private float shootingForce = 2f;
+    [SerializeField] int damage;
 
     void Awake()
     {
@@ -19,5 +20,9 @@ public abstract class Projectile : MonoBehaviour
         rb.linearVelocity = Vector3.zero;
         rb.angularVelocity = Vector3.zero;
         rb.AddForce(shooterTransform.forward * shootingForce, ForceMode.Impulse);
+    }
+
+    virtual public void OnHitEffect()
+    {
     }
 }

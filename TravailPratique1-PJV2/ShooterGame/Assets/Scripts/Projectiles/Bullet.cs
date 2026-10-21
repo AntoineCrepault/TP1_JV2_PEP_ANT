@@ -2,7 +2,6 @@ using UnityEngine;
 
 public class Bullet : Projectile
 {
-    [SerializeField] int damage = 1;
     [SerializeField] float onCollisionGlow = 20000;
     [SerializeField] float BaseGlow = 1000;
 
@@ -13,7 +12,6 @@ public class Bullet : Projectile
 
     void Awake()
     {
-        rb = GetComponent<Rigidbody>();
         originalScale = transform.localScale;
     }
 
@@ -41,10 +39,10 @@ public class Bullet : Projectile
     void OnCollisionEnter(Collision collision)
     {
         if (hit) return;
-        onHitEffect();
+        OnHitEffect();
     }
 
-    void onHitEffect()
+    override public void OnHitEffect()
     {
         hit = true;
         setGlow(onCollisionGlow);

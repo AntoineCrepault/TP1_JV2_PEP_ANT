@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 4551657984683116253}
   - component: {fileID: 3304041447769271926}
   m_Layer: 0
-  m_Name: Explosion
+  m_Name: AlienExplosion
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

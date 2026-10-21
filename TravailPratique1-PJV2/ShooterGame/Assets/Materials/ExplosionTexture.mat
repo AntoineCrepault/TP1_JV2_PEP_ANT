@@ -110,7 +110,7 @@ Material:
     - _DetailNormalMapScale: 1
     - _DstBlend: 0
     - _DstBlendAlpha: 0
-    - _EmissionIntensity: 2
+    - _EmissionIntensity: 3
     - _EnvironmentReflections: 1
     - _FresnelPower: 0
     - _GlossMapScale: 0
