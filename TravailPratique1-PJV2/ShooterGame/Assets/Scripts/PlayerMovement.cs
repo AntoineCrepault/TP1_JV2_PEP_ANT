@@ -12,14 +12,13 @@ public class PlayerMovement : MonoBehaviour
     private InputAction moveAction;
     private InputAction jumpAction;
     private Vector2 moveValue;
-
     private Vector3 direction;
     private float rotationTime = 0.1f;
     private float rotationSpeed;
-
     private float gravity = 30f;
     private float jumpSpeed = 12f;
     private float vecticalMovement = 0f;
+    [SerializeField] private Transform mainCamera;
 
     [SerializeField] private int MAX_JUMPS = 1;
     private int jumps = 0;
@@ -47,7 +46,7 @@ public class PlayerMovement : MonoBehaviour
 
         if (direction.magnitude >= 0.1f)
         {
-            float targetAngle = Mathf.Atan2(direction.x, direction.z) * Mathf.Rad2Deg;
+            float targetAngle = Mathf.Atan2(direction.x, direction.z) * Mathf.Rad2Deg + mainCamera.eulerAngles.y;
 
             float angle = Mathf.SmoothDampAngle(transform.eulerAngles.y, targetAngle, ref rotationSpeed, rotationTime);
 
@@ -56,8 +55,10 @@ public class PlayerMovement : MonoBehaviour
             float tempSpeed = speed;
             if (!characterController.isGrounded) tempSpeed /= 2;
 
-            direction.x = direction.x * tempSpeed * Time.deltaTime;
-            direction.z = direction.z * tempSpeed * Time.deltaTime;
+            Vector3 directionWithCamera = (Quaternion.Euler(0f, angle, 0f) * Vector3.forward).normalized;
+            float originalMovementMagnitude = direction.magnitude;
+            direction.x = directionWithCamera.x * tempSpeed * originalMovementMagnitude * Time.deltaTime;
+            direction.z = directionWithCamera.z * tempSpeed * originalMovementMagnitude * Time.deltaTime;
         }
         else
         {
