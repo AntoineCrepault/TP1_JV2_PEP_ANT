@@ -16,7 +16,7 @@ public class PlayerMovement : MonoBehaviour
     private float rotationTime = 0.1f;
     private float rotationSpeed;
     private float gravity = 30f;
-    private float jumpSpeed = 12f;
+    [SerializeField] private float jumpSpeed = 12f;
     private float vecticalMovement = 0f;
     [SerializeField] private Transform mainCamera;
 

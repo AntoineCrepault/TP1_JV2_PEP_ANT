@@ -59,9 +59,9 @@ public class Alien : Killable
             transform.LookAt(GetGoalDirection());
     }
 
-    void Update()
+    public override void Update()
     {
-        CheckDeath();
+        base.Update();
 
         if(isDying)
         {
@@ -80,21 +80,28 @@ public class Alien : Killable
 
     void OnCollisionEnter(Collision collision)
     {
+        isSpawning = false;
+
         if (collision.gameObject.CompareTag("Bullet"))
         {
             hit(collision.gameObject);
         }
         if (collision.gameObject.CompareTag("Player"))
         {
-            kill();
+            Debug.Log("touching player");
+            Kill();
         }
     }
 
     private void OnTriggerEnter(Collider other)
     {
-        if (isSpawning && other.gameObject.CompareTag("Floor"))
+        if (other.gameObject.CompareTag("Player"))
         {
-            isSpawning = false;
+            Kill();
+        }
+        if (other.gameObject.CompareTag("Bullet")) //Au cas où une balle manque le collider mais touche le trigger. Ne devrait pas arriver trop souvent
+        {
+            hit(other.gameObject);
         }
     }
 
