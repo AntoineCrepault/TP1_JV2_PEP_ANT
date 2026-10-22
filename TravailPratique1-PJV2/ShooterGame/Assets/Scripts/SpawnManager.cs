@@ -10,6 +10,8 @@ public class SpawnManager : MonoBehaviour
     [SerializeField] float spawnInterval = 2f;
     [SerializeField] int maxAliensAlive = 50;
     [SerializeField] int maxAlienSpawns = 500;
+    [SerializeField] CollectiblesManager collectiblesManager;
+    [SerializeField] GameObject spaceMarine;
     Alien[] aliens;
     int alienSpawns;
 
@@ -20,6 +22,8 @@ public class SpawnManager : MonoBehaviour
         for (int i = 0; i < aliens.Length; i++)
         {
             aliens[i] = Instantiate(alien, transform);
+            aliens[i].AddListener(collectiblesManager);
+            aliens[i].SetGoal(spaceMarine);
             aliens[i].gameObject.SetActive(false);
         }
 

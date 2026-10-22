@@ -48,7 +48,7 @@ public class Missile : Projectile
     void ChangeToTriger()
     {
         collider.isTrigger = true;
-        collider.transform.localScale = Vector3.one * 5f;
+        collider.transform.localScale = Vector3.one * 12f;
 
     }
 }

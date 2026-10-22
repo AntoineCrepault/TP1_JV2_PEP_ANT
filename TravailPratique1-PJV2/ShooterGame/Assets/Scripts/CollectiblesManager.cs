@@ -1,7 +1,7 @@
 using UnityEngine;
 using System.Collections.Generic;
 
-public class collectiblesManager : MonoBehaviour
+public class CollectiblesManager : MonoBehaviour
 {
     [SerializeField] private Collectible ammoPrefab;
     [SerializeField] private Collectible healthPrefab;
@@ -28,9 +28,9 @@ public class collectiblesManager : MonoBehaviour
 
     public void AlienDied(Transform alienTransform)
     {
-        Collectible collectible = GetRandomCollectible();
+        if(!ShouldDropCollectible()) return;
 
-        Debug.Log("Alien died");
+        Collectible collectible = GetRandomCollectible();
 
         if (!collectible) return;
 
@@ -38,20 +38,29 @@ public class collectiblesManager : MonoBehaviour
         collectible.gameObject.SetActive(true);
     }
 
+    bool ShouldDropCollectible()
+    {
+        if (Random.Range(0, 5) == 0) return true;
+        else return false;
+    }
+
     Collectible GetRandomCollectible()
     {
-        if (collectibles.Count == 0)
-            return null;
-
-        int randomIndex = Random.Range(0, collectibles.Count);
+        int Randomindex = Random.Range(0, collectibles.Count);
 
         for (int i = 0; i < collectibles.Count; i++)
         {
-            Collectible collectible = collectibles[(randomIndex + i) % collectibles.Count];
+            Collectible collectible = collectibles[Randomindex];
 
-            if (collectible != null && !collectible.gameObject.activeSelf)
+            if (!collectible.gameObject.activeSelf)
                 return collectible;
+
+            Randomindex++;
+
+            if (Randomindex == collectibles.Count)
+                Randomindex = 0;
         }
+
         return null;
     }
 }

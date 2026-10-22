@@ -48,7 +48,6 @@ public class Alien : Killable
 
         body.SetActive(true);
         collider.enabled = true;
-        goal = GameObject.Find("SpaceMarine");
 
         StopPhysics();
 
@@ -65,7 +64,7 @@ public class Alien : Killable
     {
         base.Update();
 
-        if(isDying)
+        if (isDying)
         {
             StopPhysics();
             return;
@@ -95,6 +94,16 @@ public class Alien : Killable
         }
     }
 
+    public void AddListener(CollectiblesManager manager)
+    {
+        alienDied.AddListener(manager.AlienDied);
+    }
+
+    public void SetGoal(GameObject spaceMarine)
+    {
+        goal = spaceMarine;
+    }
+
     private void OnTriggerEnter(Collider other)
     {
         if (other.gameObject.CompareTag("Player"))
@@ -103,7 +112,7 @@ public class Alien : Killable
         }
         if (other.gameObject.CompareTag("Projectile"))
         {
-            //hit(other.gameObject);
+            hit(other.gameObject);
         }
     }
 
@@ -157,10 +166,6 @@ public class Alien : Killable
     {
         Projectile projectile = gameObject.GetComponent<Projectile>();
         TakeDamage(projectile.getDamage());
-    }
-    public void ConnectCollectiblesManager(collectiblesManager manager)
-    {
-        alienDied.AddListener(manager.AlienDied);
     }
 
     protected override void OnDeath()
