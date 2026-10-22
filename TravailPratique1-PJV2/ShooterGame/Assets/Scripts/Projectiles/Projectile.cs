@@ -9,7 +9,7 @@ public abstract class Projectile : MonoBehaviour
     protected bool hit;
 
     [SerializeField] private float shootingForce = 2f;
-    [SerializeField] int damage;
+    [SerializeField] protected int damage;
 
     protected virtual void Awake()
     {

@@ -2,8 +2,9 @@ using UnityEngine;
 
 public class Killable : MonoBehaviour
 {
-    [SerializeField] int startingLife = 1;
-    [SerializeField] private int life;
+    [SerializeField] protected int startingLife = 1;
+    protected int life;
+    public int contactDamage;
 
     protected bool isDying;
 
@@ -18,7 +19,7 @@ public class Killable : MonoBehaviour
         CheckDeath();
     }
 
-    public void TakeDamage(int damage)
+    public virtual void TakeDamage(int damage)
     {
         if (isDying || damage <= 0) return;
 
@@ -51,7 +52,7 @@ public class Killable : MonoBehaviour
 
     public void GainHealth(int health)
     {
-        if (isDying || health >= 0) return;
+        if (isDying || health <= 0) return;
 
         life += health;
     }

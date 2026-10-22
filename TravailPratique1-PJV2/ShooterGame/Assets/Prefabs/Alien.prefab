@@ -234,6 +234,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Alien
   startingLife: 1
+  contactDamage: 1
   life: 0
   alienDied:
     m_PersistentCalls:
@@ -378,10 +379,10 @@ CapsuleCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 2
-  m_Radius: 1.5439723
-  m_Height: 4.398698
-  m_Direction: 2
-  m_Center: {x: 0.0865469, y: 2.5996907, z: 0.62510824}
+  m_Radius: 2.139329
+  m_Height: 4.5040636
+  m_Direction: 1
+  m_Center: {x: 0.06685305, y: 2.6176133, z: 0.08123875}
 --- !u!1 &616056485579276216
 GameObject:
   m_ObjectHideFlags: 0

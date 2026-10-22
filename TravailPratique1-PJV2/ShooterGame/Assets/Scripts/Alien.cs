@@ -89,7 +89,6 @@ public class Alien : Killable
         }
         if (collision.gameObject.CompareTag("Player"))
         {
-            Debug.Log("touching player");
             Kill();
         }
     }
