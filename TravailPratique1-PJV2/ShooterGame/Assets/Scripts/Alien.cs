@@ -63,8 +63,6 @@ public class Alien : Killable
     {
         base.Update();
 
-        Debug.Log(contactDamage);
-
         if(isDying)
         {
             StopPhysics();

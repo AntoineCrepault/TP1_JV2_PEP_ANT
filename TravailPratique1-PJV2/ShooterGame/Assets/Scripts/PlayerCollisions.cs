@@ -30,12 +30,4 @@ public class PlayerCollisions : MonoBehaviour
             healthManager.TakeDamage(enemy.contactDamage);
         }
     }
-
-    private void OnTriggerEnter(Collider other) 
-    {
-        if (other.gameObject.CompareTag("Enemy")) // Le trigger d'un ennemi sert de zone où le joueur peut faire des dégâts sans prendre de dommages. 
-        {
-            movementManager.addJumps(addedJumpsOnKill);
-        }
-    }
 }
