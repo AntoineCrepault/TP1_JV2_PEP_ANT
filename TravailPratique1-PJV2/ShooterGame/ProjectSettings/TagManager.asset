@@ -7,6 +7,9 @@ TagManager:
   - Floor
   - Projectile
   - Enemy
+  - PickupAmmo
+  - PickupHealth
+  - ShootBoostPickup
   layers:
   - Default
   - TransparentFX

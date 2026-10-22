@@ -39,4 +39,9 @@ public abstract class Projectile : MonoBehaviour
     {
         return damage;
     }
+    public void StopPhysics()
+    {
+        rb.linearVelocity = Vector3.zero;
+        rb.angularVelocity = Vector3.zero;
+    }
 }

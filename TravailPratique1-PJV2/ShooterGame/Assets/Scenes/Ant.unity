@@ -1418,7 +1418,8 @@ PrefabInstance:
         type: 3}
       propertyPath: missilePrefab
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 6563828788342657573, guid: 19f798a9e34714c4bb756437b364b449,
+        type: 3}
     - target: {fileID: 2637491049967821246, guid: 9dec43af0b15211438eed429d006192f,
         type: 3}
       propertyPath: mainCamera

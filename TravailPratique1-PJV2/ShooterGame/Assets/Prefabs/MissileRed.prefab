@@ -79,6 +79,7 @@ MonoBehaviour:
   damage: 5
   body: {fileID: 6197041321311186526}
   ExplosionParticle: {fileID: 843866854987238799}
+  smoke: {fileID: 7199896060117445754}
 --- !u!135 &7620951549902516632
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -5161,6 +5162,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8128078875512117519, guid: 8ae320b469af86e48b487ae2dbe18e6b,
+        type: 3}
+      propertyPath: InitialModule.startSpeed.scalar
+      value: 100
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

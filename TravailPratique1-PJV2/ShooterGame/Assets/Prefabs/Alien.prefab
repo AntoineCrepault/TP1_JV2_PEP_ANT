@@ -235,6 +235,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Alien
   startingLife: 1
   contactDamage: 1
+  life: 0
+  alienDied:
+    m_PersistentCalls:
+      m_Calls: []
   speed: 35
   deathParticle: {fileID: 582369663971640779}
 --- !u!23 &6241745564074461702

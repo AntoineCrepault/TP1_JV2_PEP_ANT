@@ -37,8 +37,7 @@ public class Bullet : Projectile
         hit = true;
         setGlow(onCollisionGlow);
 
-        rb.linearVelocity = Vector3.zero;
-        rb.angularVelocity = Vector3.zero;
+        StopPhysics();
         transform.localScale = Vector3.one * 1.3f; ;
     }
 
