@@ -195,12 +195,11 @@ GameObject:
   - component: {fileID: 6241745564074461702}
   - component: {fileID: 4430069558323379737}
   - component: {fileID: 3966641047966716124}
-  - component: {fileID: 2490379477208172364}
   - component: {fileID: 5777414614968503662}
   - component: {fileID: 360822325732746467}
   m_Layer: 8
   m_Name: Alien
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -235,7 +234,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Alien
   startingLife: 1
-  life: 0
+  contactDamage: 1
   speed: 35
   deathParticle: {fileID: 582369663971640779}
 --- !u!23 &6241745564074461702
@@ -336,20 +335,6 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 112
   m_CollisionDetection: 0
---- !u!114 &2490379477208172364
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 616056485553046870}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 87b1350b67cf8dd4fbd8cf2f8f93db65, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Killable
-  startingLife: 1
-  life: 0
 --- !u!135 &5777414614968503662
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -390,10 +375,10 @@ CapsuleCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 2
-  m_Radius: 1.5439723
-  m_Height: 4.398698
-  m_Direction: 2
-  m_Center: {x: 0.0865469, y: 2.5996907, z: 0.62510824}
+  m_Radius: 2.139329
+  m_Height: 4.5040636
+  m_Direction: 1
+  m_Center: {x: 0.06685305, y: 2.6176133, z: 0.08123875}
 --- !u!1 &616056485579276216
 GameObject:
   m_ObjectHideFlags: 0

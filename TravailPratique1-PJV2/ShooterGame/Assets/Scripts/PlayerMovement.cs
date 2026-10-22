@@ -7,7 +7,6 @@ using static UnityEngine.InputSystem.HID.HID;
 public class PlayerMovement : MonoBehaviour
 {
     [SerializeField] private float speed = 5f;
-
     private CharacterController characterController;
     private InputAction moveAction;
     private InputAction jumpAction;
@@ -83,5 +82,17 @@ public class PlayerMovement : MonoBehaviour
         // Simulation de la physique(character controller n'y est pas soumis)
         vecticalMovement -= gravity * Time.deltaTime;
         direction.y = vecticalMovement * Time.deltaTime;
+    }
+
+    public void addJumps(int _jumps)
+    {
+        if (_jumps > MAX_JUMPS)
+        {
+            jumps = MAX_JUMPS;
+        }
+        else
+        {
+            jumps = _jumps; 
+        }
     }
 }

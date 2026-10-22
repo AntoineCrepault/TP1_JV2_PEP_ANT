@@ -5,7 +5,7 @@ public abstract class Projectile : MonoBehaviour
 {
     protected Rigidbody rb;
     [SerializeField] private float shootingForce = 2f;
-    [SerializeField] int damage;
+    [SerializeField] protected int damage;
 
     void Awake()
     {

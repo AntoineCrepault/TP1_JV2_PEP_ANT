@@ -63,6 +63,8 @@ public class Alien : Killable
     {
         base.Update();
 
+        Debug.Log(contactDamage);
+
         if(isDying)
         {
             StopPhysics();
@@ -88,7 +90,6 @@ public class Alien : Killable
         }
         if (collision.gameObject.CompareTag("Player"))
         {
-            Debug.Log("touching player");
             Kill();
         }
     }
