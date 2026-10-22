@@ -819,8 +819,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7551864084136434475}
-  - component: {fileID: 4752395972421798417}
   - component: {fileID: 8951425917366006430}
+  - component: {fileID: 2624200395765455082}
   m_Layer: 0
   m_Name: PickupAmmo
   m_TagString: PickupAmmo
@@ -837,7 +837,7 @@ Transform:
   m_GameObject: {fileID: 7171504067025027473}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -13.336732, y: 1.97, z: -5.791971}
+  m_LocalPosition: {x: 0, y: 5, z: 0}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -856,19 +856,6 @@ Transform:
   - {fileID: 9168699032943065728}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &4752395972421798417
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7171504067025027473}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 23a862f10e09ba047915b9236753ab2a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Collectible
-  lifetime: 15
 --- !u!135 &8951425917366006430
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -890,6 +877,20 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 1.5
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &2624200395765455082
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7171504067025027473}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 69f83ff31e1c8664a8c2e1fbd61b0f86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AmmoCrate
+  lifetime: 15
+  ammoCount: 2
 --- !u!1 &7262976537300094628
 GameObject:
   m_ObjectHideFlags: 0

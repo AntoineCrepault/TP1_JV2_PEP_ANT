@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class Collectible : MonoBehaviour
+public abstract class Collectible : MonoBehaviour
 {
     [SerializeField] private float lifetime = 15f;
     private float timer;
@@ -8,10 +8,9 @@ public class Collectible : MonoBehaviour
     void OnEnable()
     {
         timer = 0f;
-        Debug.Log("Collectible activé : " + name, this);
     }
 
-    void Update()
+    protected virtual void Update()
     {
         timer += Time.deltaTime;
 
@@ -23,7 +22,13 @@ public class Collectible : MonoBehaviour
     {
         if (other.CompareTag("Player"))
         {
+            applyEffects(other.gameObject);
             gameObject.SetActive(false);
         }
+    }
+
+    protected virtual void applyEffects(GameObject player) //Appliquer un effet X au joueur
+    {
+
     }
 }

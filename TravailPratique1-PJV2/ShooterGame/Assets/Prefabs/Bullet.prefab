@@ -136,6 +136,8 @@ MonoBehaviour:
   damage: 1
   onCollisionGlow: 20000
   BaseGlow: 1000
+  defaultColor: {r: 0, g: 0.9019608, b: 1, a: 0}
+  defaultEmissionColor: {r: 0, g: 0.2901961, b: 1, a: 0}
 --- !u!136 &6420726601985645839
 CapsuleCollider:
   m_ObjectHideFlags: 0

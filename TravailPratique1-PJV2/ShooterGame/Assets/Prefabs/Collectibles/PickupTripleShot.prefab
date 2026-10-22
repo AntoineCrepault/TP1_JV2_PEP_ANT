@@ -99,10 +99,10 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 474840}
-  - component: {fileID: 7224857138955054456}
-  - component: {fileID: -8221775043169151104}
+  - component: {fileID: 8732392712143914379}
+  - component: {fileID: -6766278723714608212}
   m_Layer: 0
-  m_Name: ShootBoostPickup
+  m_Name: PickupTripleShot
   m_TagString: ShootBoostPickup
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -124,21 +124,8 @@ Transform:
   - {fileID: 406628}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &7224857138955054456
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 105092}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 23a862f10e09ba047915b9236753ab2a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Collectible
-  lifetime: 15
---- !u!135 &-8221775043169151104
-SphereCollider:
+--- !u!65 &8732392712143914379
+BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -156,8 +143,28 @@ SphereCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Radius: 1.5
-  m_Center: {x: 0, y: 0, z: 0}
+  m_Size: {x: 4.4002085, y: 4.288556, z: 1}
+  m_Center: {x: 0.05146742, y: 4.843784, z: 0}
+--- !u!114 &-6766278723714608212
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 105092}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9f8b3aacbae230a499bc4d6035be28a6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TripleShot
+  lifetime: 15
+  effectDuration: 5
+  fireRate: 0
+  overrideColors: 1
+  color: {r: 0, g: 0.9019608, b: 1, a: 0}
+  emissionColor: {r: 0, g: 0.2901961, b: 1, a: 0}
+  spread: 20
+  boltAmount: 3
 --- !u!1 &106108
 GameObject:
   m_ObjectHideFlags: 0

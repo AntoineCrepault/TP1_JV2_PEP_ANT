@@ -1,18 +1,19 @@
 using System;
+using TMPro;
 using UnityEngine;
 
 public class PlayerHealthManager : Killable
 {
+    private string SPRITE_REFERENCE = "<sprite=0>";
     [SerializeField] private float InvulnerabilityTime;
     private float InvulnerabilityTimer;
+    [SerializeField] private TextMeshProUGUI healthIndicator;
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+        updateHealthIndicator();
     }
 
-    // Update is called once per frame
      public override void Update()
     {
         if(InvulnerabilityTimer > 0)
@@ -39,6 +40,17 @@ public class PlayerHealthManager : Killable
     {
         base.TakeDamage(damage);
         InvulnerabilityTimer = InvulnerabilityTime;
-        Debug.Log(life);
+        updateHealthIndicator();
+    }
+
+    private void updateHealthIndicator()
+    {
+        healthIndicator.text = life.ToString() + SPRITE_REFERENCE;
+    }
+
+    public override void GainHealth(int health)
+    {
+        base.GainHealth(health);
+        updateHealthIndicator();
     }
 }

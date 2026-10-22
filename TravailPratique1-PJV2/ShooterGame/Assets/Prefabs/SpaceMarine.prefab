@@ -2036,9 +2036,16 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Gun
   BULLET_AMOUNT: 180
+  MISSILES_AMOUNT: 30
+  INITIAL_MISSILES: 5
+  missileField: {fileID: 0}
   bulletPrefab: {fileID: 3103319405633509068, guid: 8bbb76467fcd6114abd54c48fc68966e,
     type: 3}
+  missilePrefab: {fileID: 6563828788342657573, guid: 19f798a9e34714c4bb756437b364b449,
+    type: 3}
   fireRate: 5
+  missileFireRate: 1
+  missileAmmo: 0
 --- !u!1 &3375544826861410126
 GameObject:
   m_ObjectHideFlags: 0
@@ -2050,6 +2057,8 @@ GameObject:
   - component: {fileID: 8712368489198723589}
   - component: {fileID: 8829995020546840712}
   - component: {fileID: 2637491049967821246}
+  - component: {fileID: 4290735408874677490}
+  - component: {fileID: 3899834618249788721}
   m_Layer: 3
   m_Name: SpaceMarine
   m_TagString: Player
@@ -2112,8 +2121,38 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
   speed: 20
+  jumpSpeed: 18
   mainCamera: {fileID: 0}
   MAX_JUMPS: 1
+--- !u!114 &4290735408874677490
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3375544826861410126}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 94e0585273be44a4b926e29386f098c4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerCollisions
+  addedJumpsOnKill: 1
+--- !u!114 &3899834618249788721
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3375544826861410126}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cb2d19996985acd41b2bf919726764d7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerHealthManager
+  startingLife: 5
+  contactDamage: 0
+  InvulnerabilityTime: 1
+  healthIndicator: {fileID: 0}
 --- !u!1 &3802288764080375219
 GameObject:
   m_ObjectHideFlags: 0

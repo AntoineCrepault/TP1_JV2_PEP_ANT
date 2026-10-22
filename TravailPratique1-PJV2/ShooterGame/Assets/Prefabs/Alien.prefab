@@ -196,7 +196,7 @@ GameObject:
   - component: {fileID: 4430069558323379737}
   - component: {fileID: 3966641047966716124}
   - component: {fileID: 5777414614968503662}
-  - component: {fileID: 360822325732746467}
+  - component: {fileID: 6715378235746831288}
   m_Layer: 8
   m_Name: Alien
   m_TagString: Enemy
@@ -235,7 +235,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Alien
   startingLife: 1
   contactDamage: 1
-  life: 0
   alienDied:
     m_PersistentCalls:
       m_Calls: []
@@ -358,10 +357,10 @@ SphereCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Radius: 2.4472415
-  m_Center: {x: 0.078686714, y: 0.08252263, z: 0.5535898}
---- !u!136 &360822325732746467
-CapsuleCollider:
+  m_Radius: 2.3427088
+  m_Center: {x: 0.078686714, y: -0.022010088, z: 0.5535898}
+--- !u!65 &6715378235746831288
+BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -378,11 +377,9 @@ CapsuleCollider:
   m_IsTrigger: 1
   m_ProvidesContacts: 0
   m_Enabled: 1
-  serializedVersion: 2
-  m_Radius: 2.139329
-  m_Height: 4.5040636
-  m_Direction: 1
-  m_Center: {x: 0.06685305, y: 2.6176133, z: 0.08123875}
+  serializedVersion: 3
+  m_Size: {x: 1.6868916, y: 2.0796227, z: 3.507885}
+  m_Center: {x: 0.12788868, y: 2.789017, z: 0.5461159}
 --- !u!1 &616056485579276216
 GameObject:
   m_ObjectHideFlags: 0

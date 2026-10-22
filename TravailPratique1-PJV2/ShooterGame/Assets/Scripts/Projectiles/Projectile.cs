@@ -17,14 +17,13 @@ public abstract class Projectile : MonoBehaviour
         originalScale = transform.localScale;
     }
 
-    public void Shoot(Transform shooterTransform)
+    public void Shoot(Vector3 shooterPosition, Quaternion shooterRotation)
     {
-        transform.SetLocalPositionAndRotation(shooterTransform.position, shooterTransform.rotation);
+        transform.SetLocalPositionAndRotation(shooterPosition, shooterRotation);
         gameObject.SetActive(true);
 
-        rb.linearVelocity = Vector3.zero;
-        rb.angularVelocity = Vector3.zero;
-        rb.AddForce(shooterTransform.forward * shootingForce, ForceMode.Impulse);
+        StopPhysics();
+        rb.AddForce(shooterRotation * Vector3.forward * shootingForce, ForceMode.Impulse);
     }
     void OnCollisionEnter(Collision collision)
     {

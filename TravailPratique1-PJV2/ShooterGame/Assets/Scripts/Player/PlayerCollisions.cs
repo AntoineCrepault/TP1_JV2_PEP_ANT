@@ -6,13 +6,13 @@ public class PlayerCollisions : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
 
     private PlayerHealthManager healthManager;
-    private PlayerMovement movementManager;
+    private Gun gun;
     [SerializeField] private int addedJumpsOnKill;
 
     void Start()
     {
         healthManager = GetComponent<PlayerHealthManager>();
-        movementManager = GetComponent<PlayerMovement>();
+        gun = gameObject.GetComponentInChildren<Gun>();
     }
 
     // Update is called once per frame
@@ -29,5 +29,10 @@ public class PlayerCollisions : MonoBehaviour
 
             healthManager.TakeDamage(enemy.contactDamage);
         }
+
+        if (collision.gameObject.CompareTag("PickupHealth"))
+        {
+        }
+
     }
 }
