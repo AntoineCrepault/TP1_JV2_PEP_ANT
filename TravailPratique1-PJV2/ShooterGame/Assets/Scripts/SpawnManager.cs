@@ -15,19 +15,11 @@ public class SpawnManager : MonoBehaviour
 
     void Start()
     {
-        collectiblesManager manager = FindFirstObjectByType<collectiblesManager>();
-        if (manager == null)
-        {
-            Debug.LogError("Place a CollectiblesManager in the scene before starting the game.", this);
-            return;
-        }
-
         aliens = new Alien[maxAliensAlive];
 
         for (int i = 0; i < aliens.Length; i++)
         {
             aliens[i] = Instantiate(alien, transform);
-            aliens[i].ConnectCollectiblesManager(manager);
             aliens[i].gameObject.SetActive(false);
         }
 
