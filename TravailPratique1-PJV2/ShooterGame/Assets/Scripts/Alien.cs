@@ -1,9 +1,11 @@
 using UnityEngine;
 using UnityEngine.AI;
+using UnityEngine.Events;
 using System.Collections;
 
 public class Alien : Killable
 {
+    [SerializeField] private UnityEvent<Transform> alienDied;
     [SerializeField] float speed = 3f;
     [SerializeField] ParticleSystem deathParticle;
     GameObject body;
@@ -99,9 +101,9 @@ public class Alien : Killable
         {
             Kill();
         }
-        if (other.gameObject.CompareTag("Projectile")) //Au cas où une balle manque le collider mais touche le trigger. Ne devrait pas arriver trop souvent
+        if (other.gameObject.CompareTag("Projectile"))
         {
-            hit(other.gameObject);
+            //hit(other.gameObject);
         }
     }
 
@@ -156,8 +158,14 @@ public class Alien : Killable
         Projectile projectile = gameObject.GetComponent<Projectile>();
         TakeDamage(projectile.getDamage());
     }
+    public void ConnectCollectiblesManager(collectiblesManager manager)
+    {
+        alienDied.AddListener(manager.AlienDied);
+    }
+
     protected override void OnDeath()
     {
+        alienDied.Invoke(transform);
         StartCoroutine(DeathEffect());
     }
 

@@ -6,15 +6,12 @@ public class Missile : Projectile
     Collider collider;
     [SerializeField] GameObject body;
     [SerializeField] ParticleSystem ExplosionParticle;
+    [SerializeField] ParticleSystem smoke;
 
     IEnumerator DeathEffect()
     {
+        smoke.Stop();
         body.SetActive(false);
-        rb.linearVelocity = Vector3.zero;
-        rb.angularVelocity = Vector3.zero;
-        collider.isTrigger = true;
-
-        collider.transform.localScale = Vector3.one * 3f;
 
         ExplosionParticle.gameObject.SetActive(true);
         ExplosionParticle.Play();
@@ -33,18 +30,25 @@ public class Missile : Projectile
     {
         body.SetActive(true);
         collider.isTrigger = false;
-        hit = false;
+
         transform.localScale = originalScale;
 
-        ExplosionParticle.Stop(
-            true,
-            ParticleSystemStopBehavior.StopEmittingAndClear
-        );
+        smoke.gameObject.SetActive(true);
+        smoke.Play();
+
+        ExplosionParticle.Stop(true, ParticleSystemStopBehavior.StopEmittingAndClear);
         ExplosionParticle.gameObject.SetActive(false);
     }
     public override void OnHitEffect()
     {
-        hit = true;
+        ChangeToTriger();
+        StopPhysics();
         StartCoroutine(DeathEffect());
+    }
+    void ChangeToTriger()
+    {
+        collider.isTrigger = true;
+        collider.transform.localScale = Vector3.one * 5f;
+
     }
 }
