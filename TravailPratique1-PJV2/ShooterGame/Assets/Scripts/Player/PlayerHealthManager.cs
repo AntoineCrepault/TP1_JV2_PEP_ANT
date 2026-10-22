@@ -4,15 +4,8 @@ using UnityEngine;
 
 public class PlayerHealthManager : Killable
 {
-    private string SPRITE_REFERENCE = "<sprite=0>";
     [SerializeField] private float InvulnerabilityTime;
     private float InvulnerabilityTimer;
-    [SerializeField] private TextMeshProUGUI healthIndicator;
-
-    void Start()
-    {
-        updateHealthIndicator();
-    }
 
      public override void Update()
     {
@@ -40,17 +33,10 @@ public class PlayerHealthManager : Killable
     {
         base.TakeDamage(damage);
         InvulnerabilityTimer = InvulnerabilityTime;
-        updateHealthIndicator();
-    }
-
-    private void updateHealthIndicator()
-    {
-        healthIndicator.text = life.ToString() + SPRITE_REFERENCE;
     }
 
     public override void GainHealth(int health)
     {
         base.GainHealth(health);
-        updateHealthIndicator();
     }
 }

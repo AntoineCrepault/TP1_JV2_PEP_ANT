@@ -5122,6 +5122,7 @@ GameObject:
   - component: {fileID: 7228464154158105635}
   - component: {fileID: 6032057419323551996}
   - component: {fileID: 2194731543071904580}
+  - component: {fileID: -622868361605719507}
   m_Layer: 7
   m_Name: Portal
   m_TagString: Untagged
@@ -5240,6 +5241,20 @@ MonoBehaviour:
   healthBar: {fileID: 1570217305869861771}
   contactDamage: 0
   deathParticle: {fileID: 2904300888798303940}
+--- !u!114 &-622868361605719507
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6210251116224998658}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fea4111b912fad4469dca4ea7daa2bde, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Hover
+  amplitude: 0.04
+  speed: 1.5
 --- !u!1 &7400242775358867728
 GameObject:
   m_ObjectHideFlags: 0

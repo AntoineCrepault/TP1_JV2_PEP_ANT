@@ -190,9 +190,6 @@ GameObject:
   m_Component:
   - component: {fileID: 503833252289101323}
   - component: {fileID: 4581546278078533767}
-  - component: {fileID: 3727822628851440244}
-  - component: {fileID: 195556130734788602}
-  - component: {fileID: 2799243103072522128}
   m_Layer: 0
   m_Name: GlassCassing
   m_TagString: PickupHealth
@@ -241,47 +238,6 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 1.5
   m_Center: {x: 0, y: 0, z: 0}
---- !u!114 &3727822628851440244
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2737836922181603549}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c2e6af629de71984b97aa7780f0d8fd3, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::HealthCrate
-  lifetime: 15
-  healAmount: 1
---- !u!114 &195556130734788602
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2737836922181603549}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2d131ac77a1876642a5b344c9cc96526, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Spin
-  rotationSpeed: 30
---- !u!114 &2799243103072522128
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2737836922181603549}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fea4111b912fad4469dca4ea7daa2bde, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Hover
-  amplitude: 0.01
-  speed: 1.5
 --- !u!1 &2899836112663735584
 GameObject:
   m_ObjectHideFlags: 0
