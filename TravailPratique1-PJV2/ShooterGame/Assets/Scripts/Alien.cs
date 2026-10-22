@@ -82,7 +82,7 @@ public class Alien : Killable
     {
         isSpawning = false;
 
-        if (collision.gameObject.CompareTag("Bullet"))
+        if (collision.gameObject.CompareTag("Projectile"))
         {
             hit(collision.gameObject);
         }
@@ -99,7 +99,7 @@ public class Alien : Killable
         {
             Kill();
         }
-        if (other.gameObject.CompareTag("Bullet")) //Au cas où une balle manque le collider mais touche le trigger. Ne devrait pas arriver trop souvent
+        if (other.gameObject.CompareTag("Projectile")) //Au cas où une balle manque le collider mais touche le trigger. Ne devrait pas arriver trop souvent
         {
             hit(other.gameObject);
         }
@@ -153,8 +153,8 @@ public class Alien : Killable
 
     void hit(GameObject gameObject)
     {
-        Bullet bullet = gameObject.GetComponent<Bullet>();
-        TakeDamage(bullet.getDamage());
+        Projectile projectile = gameObject.GetComponent<Projectile>();
+        TakeDamage(projectile.getDamage());
     }
     protected override void OnDeath()
     {

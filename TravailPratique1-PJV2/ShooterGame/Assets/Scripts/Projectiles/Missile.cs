@@ -3,14 +3,18 @@ using System.Collections;
 
 public class Missile : Projectile
 {
-    Collider triger;
+    Collider collider;
+    [SerializeField] GameObject body;
     [SerializeField] ParticleSystem ExplosionParticle;
+
     IEnumerator DeathEffect()
     {
+        body.SetActive(false);
         rb.linearVelocity = Vector3.zero;
         rb.angularVelocity = Vector3.zero;
+        collider.isTrigger = true;
 
-        triger.transform.localScale = Vector3.one * 10;
+        collider.transform.localScale = Vector3.one * 3f;
 
         ExplosionParticle.gameObject.SetActive(true);
         ExplosionParticle.Play();
@@ -20,12 +24,27 @@ public class Missile : Projectile
 
         gameObject.SetActive(false);
     }
-    void Awake()
+    protected override void Awake()
     {
-        triger = GetComponent<Collider>();
+        base.Awake();
+        collider = GetComponent<Collider>();
     }
-    void Update()
+    void OnEnable()
     {
-        
+        body.SetActive(true);
+        collider.isTrigger = false;
+        hit = false;
+        transform.localScale = originalScale;
+
+        ExplosionParticle.Stop(
+            true,
+            ParticleSystemStopBehavior.StopEmittingAndClear
+        );
+        ExplosionParticle.gameObject.SetActive(false);
+    }
+    public override void OnHitEffect()
+    {
+        hit = true;
+        StartCoroutine(DeathEffect());
     }
 }
