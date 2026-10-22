@@ -42,6 +42,7 @@ public class Missile : Projectile
     public override void OnHitEffect()
     {
         ChangeToTriger();
+        collider.enabled = false;
         StopPhysics();
         StartCoroutine(DeathEffect());
     }
