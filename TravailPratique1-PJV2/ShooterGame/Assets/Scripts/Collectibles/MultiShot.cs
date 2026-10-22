@@ -10,7 +10,7 @@ public class TripleShot : Collectible
     [SerializeField] Color emissionColor;
     [SerializeField] float spread;
     [SerializeField] int boltAmount;
-    protected override void applyEffects(GameObject player)
+    protected override void ApplyEffects(GameObject player)
     {
         Gun gun = player.GetComponentInChildren<Gun>();
         gun.AddMultiShotTime(effectDuration);

@@ -5,6 +5,7 @@ using System.Collections.Generic;
 public class CollectiblesManager : MonoBehaviour
 {
     [SerializeField] private CollectiblePoolEntry[] collectiblePools;
+    [SerializeField] private float verticalOffset;
 
     private List<Collectible> collectibles = new List<Collectible>();
 
@@ -32,12 +33,13 @@ public class CollectiblesManager : MonoBehaviour
         if (collectible == null) return;
 
         collectible.transform.position = alienTransform.position;
+        collectible.transform.position = collectible.transform.position + Vector3.up * verticalOffset;
         collectible.gameObject.SetActive(true);
     }
 
     bool ShouldDropCollectible()
     {
-        return Random.Range(0, 5) == 0;
+        return Random.Range(0, 5) == 3;
     }
 
     Collectible GetRandomCollectible()

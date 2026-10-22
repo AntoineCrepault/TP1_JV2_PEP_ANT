@@ -44,10 +44,23 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bea1153ba61d42046a785012c8b64ab9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::collectiblesManager
-  ammoPrefab: {fileID: 4752395972421798417, guid: 72bb4530bfcf4f85caa83e860f084754,
-    type: 3}
-  healthPrefab: {fileID: 3543175842604169235, guid: 2ef37418cfb962cd8bca74555d24c6d6,
-    type: 3}
-  shootBoostPrefab: {fileID: 7224857138955054456, guid: 941d6224549424c91b1cf112b44ec0cb,
-    type: 3}
-  collectibleAmount: 20
+  collectiblePools:
+  - prefab: {fileID: 2624200395765455082, guid: 72bb4530bfcf4f85caa83e860f084754,
+      type: 3}
+    amount: 20
+  - prefab: {fileID: -1008810331907636975, guid: 2ef37418cfb962cd8bca74555d24c6d6,
+      type: 3}
+    amount: 20
+  - prefab: {fileID: -6766278723714608212, guid: 941d6224549424c91b1cf112b44ec0cb,
+      type: 3}
+    amount: 20
+  - prefab: {fileID: -7685219065425796919, guid: a817ad7edfa79394c92a326205bfb6a1,
+      type: 3}
+    amount: 5
+  - prefab: {fileID: 8203300796087203495, guid: b32995c0e6200b145b2982cd3941c577,
+      type: 3}
+    amount: 5
+  - prefab: {fileID: 2460332794167555179, guid: 8d8b1d82b83ab0a44a4a845cf9af6ea4,
+      type: 3}
+    amount: 5
+  verticalOffset: 7

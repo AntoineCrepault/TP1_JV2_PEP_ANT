@@ -461,6 +461,8 @@ GameObject:
   - component: {fileID: 6699140894155902513}
   - component: {fileID: -4409721402578969563}
   - component: {fileID: -1008810331907636975}
+  - component: {fileID: 8675187646023236589}
+  - component: {fileID: -2870109022067075117}
   m_Layer: 0
   m_Name: PickupHealth
   m_TagString: PickupHealth
@@ -523,3 +525,30 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::HealthCrate
   lifetime: 15
   healAmount: 1
+--- !u!114 &8675187646023236589
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6319660280540615819}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2d131ac77a1876642a5b344c9cc96526, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Spin
+  rotationSpeed: 30
+--- !u!114 &-2870109022067075117
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6319660280540615819}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fea4111b912fad4469dca4ea7daa2bde, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Hover
+  amplitude: 0.01
+  speed: 1.5

@@ -821,6 +821,8 @@ GameObject:
   - component: {fileID: 7551864084136434475}
   - component: {fileID: 8951425917366006430}
   - component: {fileID: 2624200395765455082}
+  - component: {fileID: -2495067701841173289}
+  - component: {fileID: -3957148406533790992}
   m_Layer: 0
   m_Name: PickupAmmo
   m_TagString: PickupAmmo
@@ -891,6 +893,33 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AmmoCrate
   lifetime: 15
   ammoCount: 2
+--- !u!114 &-2495067701841173289
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7171504067025027473}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fea4111b912fad4469dca4ea7daa2bde, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Hover
+  amplitude: 0.01
+  speed: 1.5
+--- !u!114 &-3957148406533790992
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7171504067025027473}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2d131ac77a1876642a5b344c9cc96526, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Spin
+  rotationSpeed: 30
 --- !u!1 &7262976537300094628
 GameObject:
   m_ObjectHideFlags: 0

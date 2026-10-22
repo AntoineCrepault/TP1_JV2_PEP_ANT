@@ -101,6 +101,8 @@ GameObject:
   - component: {fileID: 474840}
   - component: {fileID: 8732392712143914379}
   - component: {fileID: -6766278723714608212}
+  - component: {fileID: 1216380648430659861}
+  - component: {fileID: -1219470254221717493}
   m_Layer: 0
   m_Name: PickupTripleShot
   m_TagString: ShootBoostPickup
@@ -165,6 +167,33 @@ MonoBehaviour:
   emissionColor: {r: 0, g: 0.2901961, b: 1, a: 0}
   spread: 20
   boltAmount: 3
+--- !u!114 &1216380648430659861
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 105092}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2d131ac77a1876642a5b344c9cc96526, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Spin
+  rotationSpeed: 30
+--- !u!114 &-1219470254221717493
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 105092}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fea4111b912fad4469dca4ea7daa2bde, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Hover
+  amplitude: 0.01
+  speed: 1.5
 --- !u!1 &106108
 GameObject:
   m_ObjectHideFlags: 0

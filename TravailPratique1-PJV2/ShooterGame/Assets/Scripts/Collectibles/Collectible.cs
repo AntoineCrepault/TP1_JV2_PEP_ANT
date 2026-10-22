@@ -22,12 +22,17 @@ public abstract class Collectible : MonoBehaviour
     {
         if (other.CompareTag("Player"))
         {
-            applyEffects(other.gameObject);
+            ApplyEffects(other.gameObject);
             gameObject.SetActive(false);
         }
     }
 
-    protected virtual void applyEffects(GameObject player) //Appliquer un effet X au joueur
+    protected virtual void ApplyEffects(GameObject player) //Appliquer un effet quelconque au joueur
+    {
+
+    }
+
+    private void Spin()
     {
 
     }
