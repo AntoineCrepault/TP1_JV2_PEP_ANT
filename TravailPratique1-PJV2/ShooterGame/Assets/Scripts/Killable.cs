@@ -3,6 +3,8 @@ using UnityEngine;
 public abstract class Killable : MonoBehaviour
 {
     [SerializeField] protected int startingLife = 1;
+
+    [SerializeField] HealthBar healthBar;
     protected int life;
     public int contactDamage;
 
@@ -17,6 +19,10 @@ public abstract class Killable : MonoBehaviour
     public virtual void Update()
     {
         CheckDeath();
+        if(healthBar != null)
+        {
+            healthBar.UpdateHeathBar(life, startingLife);
+        }
     }
 
     public virtual void TakeDamage(int damage)
