@@ -6,13 +6,10 @@ public class Bullet : Projectile
     [SerializeField] float BaseGlow = 1000;
 
     float timer;
-    Vector3 originalScale;
 
-    bool hit;
-
-    void Awake()
+    protected override void Awake()
     {
-        originalScale = transform.localScale;
+        base.Awake();
     }
 
     void OnEnable()
@@ -35,13 +32,6 @@ public class Bullet : Projectile
         if (timer >= 0.1f)
             gameObject.SetActive(false);
     }
-
-    void OnCollisionEnter(Collision collision)
-    {
-        if (hit) return;
-        OnHitEffect();
-    }
-
     override public void OnHitEffect()
     {
         hit = true;
@@ -56,10 +46,5 @@ public class Bullet : Projectile
     {
         Material material = gameObject.GetComponent<Renderer>().material;
         material.SetFloat("_EmissionIntensity", glow);
-    }
-
-    public int getDamage()
-    {
-        return damage;
     }
 }
