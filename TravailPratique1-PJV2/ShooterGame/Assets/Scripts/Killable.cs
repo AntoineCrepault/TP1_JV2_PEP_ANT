@@ -4,7 +4,7 @@ public abstract class Killable : MonoBehaviour
 {
     [SerializeField] protected int startingLife = 1;
 
-    [SerializeField] HealthBar healthBar;
+    [SerializeField] protected HealthBar healthBar;
 
     protected int life;
     public int contactDamage;
@@ -14,6 +14,10 @@ public abstract class Killable : MonoBehaviour
     protected virtual void OnEnable()
     {
         life = startingLife;
+
+        if (healthBar != null)
+            healthBar.gameObject.SetActive(true);
+
         isDying = false;
     }
 
@@ -21,9 +25,7 @@ public abstract class Killable : MonoBehaviour
     {
         CheckDeath();
         if(healthBar != null)
-        {
             healthBar.UpdateHeathBar(life, startingLife);
-        }
     }
 
     public virtual void TakeDamage(int damage)
@@ -44,6 +46,10 @@ public abstract class Killable : MonoBehaviour
         if (isDying) return;
 
         isDying = true;
+
+        if(healthBar != null)
+            healthBar.gameObject.SetActive(false);
+
         OnDeath();
     }
 

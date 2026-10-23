@@ -1,22 +1,23 @@
 using System;
+using System.Collections;
 using TMPro;
 using UnityEngine;
 using UnityEngine.AI;
-using System.Collections;
+using UnityEngine.Events;
 
 public class PlayerHealthManager : Killable
 {
+    [SerializeField] private UnityEvent<Transform> playerDied;
     [SerializeField] private float InvulnerabilityTime;
     private float InvulnerabilityTimer;
 
-    AudioSource playerHitSound;
-    AudioSource playerDieSound;
+    AudioSource playerSound;
 
     private IEnumerator DeathEffect()
     {
-        playerDieSound.PlayOneShot(SoundManager.Instance.MarineDeathClip);
+        playerSound.PlayOneShot(SoundManager.Instance.MarineDeathClip);
 
-        while (playerDieSound.isPlaying)
+        while (playerSound.isPlaying)
             yield return null;
 
         base.OnDeath();
@@ -24,8 +25,7 @@ public class PlayerHealthManager : Killable
 
     void Awake()
     {
-        playerHitSound = GetComponent<AudioSource>();
-        playerDieSound = GetComponent<AudioSource>();
+        playerSound = GetComponent<AudioSource>();
     }
 
     public override void Update()
@@ -47,6 +47,7 @@ public class PlayerHealthManager : Killable
 
     protected override void OnDeath()
     {
+        playerDied.Invoke(transform);
         StartCoroutine(DeathEffect());
     }
 
@@ -59,7 +60,7 @@ public class PlayerHealthManager : Killable
     {
         base.TakeDamage(damage);
         InvulnerabilityTimer = InvulnerabilityTime;
-        playerHitSound.PlayOneShot(SoundManager.Instance.MarineHurtClip);
+        playerSound.PlayOneShot(SoundManager.Instance.MarineHurtClip);
     }
 
     public override void GainHealth(int health)

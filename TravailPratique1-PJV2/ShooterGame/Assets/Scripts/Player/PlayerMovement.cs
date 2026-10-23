@@ -25,6 +25,7 @@ public class PlayerMovement : MonoBehaviour
     void Start()
     {
         characterController = GetComponent<CharacterController>();
+        characterController.enabled = true;
         moveAction = InputSystem.actions.FindAction("Move");
         jumpAction = InputSystem.actions.FindAction("Jump");
     }
@@ -94,5 +95,11 @@ public class PlayerMovement : MonoBehaviour
         {
             jumps = _jumps; 
         }
+    }
+
+    public void PlayerDied()
+    {
+        characterController.enabled = false;
+        Debug.Log("died");
     }
 }
