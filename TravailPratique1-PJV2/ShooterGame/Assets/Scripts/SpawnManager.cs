@@ -2,6 +2,7 @@ using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.Events;
 
 public class SpawnManager : MonoBehaviour
 {
@@ -12,6 +13,7 @@ public class SpawnManager : MonoBehaviour
     [SerializeField] int maxAlienSpawns = 500;
     [SerializeField] CollectiblesManager collectiblesManager;
     [SerializeField] GameObject spaceMarine;
+    [SerializeField] UnityEvent stageCleared;
     Alien[] aliens;
     int alienSpawns;
 
@@ -41,6 +43,7 @@ public class SpawnManager : MonoBehaviour
 
     void Update()
     {
+        checkStage();
     }
 
     void SpawnAlien()
@@ -78,5 +81,21 @@ public class SpawnManager : MonoBehaviour
 
         int randomIndex = UnityEngine.Random.Range(0, portals.Count);
         return portals[randomIndex];
+    }
+
+    private void checkStage()
+    {
+
+        foreach (Portal portal in portals)
+        {
+            if (portal.isActiveAndEnabled) return;
+        }
+
+        foreach (Alien alien in aliens)
+        {
+            if (alien.isActiveAndEnabled) return;
+        }
+
+        stageCleared.Invoke();
     }
 }
