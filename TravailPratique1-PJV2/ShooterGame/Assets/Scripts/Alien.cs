@@ -8,6 +8,7 @@ public class Alien : Killable
     [SerializeField] private UnityEvent<Transform> alienDied;
     [SerializeField] float speed = 3f;
     [SerializeField] ParticleSystem deathParticle;
+    AudioSource deathSound;
     GameObject body;
     NavMeshAgent agent;
     Rigidbody rb;
@@ -30,7 +31,7 @@ public class Alien : Killable
         while (deathParticle.IsAlive(true))
             yield return null;
 
-        gameObject.SetActive(false);
+        base.OnDeath();
     }
 
 
