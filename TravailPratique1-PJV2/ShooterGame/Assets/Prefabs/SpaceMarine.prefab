@@ -2260,7 +2260,6 @@ MonoBehaviour:
   healthBar: {fileID: 3610102831402003135}
   contactDamage: 0
   InvulnerabilityTime: 1
-  healthIndicator: {fileID: 0}
 --- !u!1 &3802288764080375219
 GameObject:
   m_ObjectHideFlags: 0
