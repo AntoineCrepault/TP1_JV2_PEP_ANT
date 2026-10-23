@@ -2260,12 +2260,13 @@ MonoBehaviour:
   startingLife: 5
   healthBar: {fileID: 3610102831402003135}
   contactDamage: 0
-  PlayerDied:
+  playerDied:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 2637491049967821246}
-        m_TargetAssemblyTypeName: PlayerMovement, Assembly-CSharp
-        m_MethodName: PlayerDied
+      - m_Target: {fileID: 8830616367798350548, guid: 4bc8c0e865f33864d9d2dedbd3ca4c86,
+          type: 3}
+        m_TargetAssemblyTypeName: GameManager, Assembly-CSharp
+        m_MethodName: LoseGame
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
