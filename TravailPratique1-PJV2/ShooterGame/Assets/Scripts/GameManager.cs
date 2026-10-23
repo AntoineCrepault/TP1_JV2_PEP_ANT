@@ -1,5 +1,7 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using System.Collections;
+
 
 public class GameManager : MonoBehaviour
 {
@@ -12,10 +14,19 @@ public class GameManager : MonoBehaviour
     [SerializeField] GameObject gameOverOverlay;
     [SerializeField] GameObject gameWonOverlay;
 
+    AudioSource winMusic;
+
     private InputAction pause;
+
+    private IEnumerator OnWinMusic()
+    {
+        yield return new WaitForSecondsRealtime(3f);
+        winMusic.Play();
+    }
     void Start()
     {
         pause = InputSystem.actions.FindAction("Pause");
+        winMusic = GetComponent<AudioSource>();
     }
     void Update()
     {
@@ -49,8 +60,10 @@ public class GameManager : MonoBehaviour
 
     public void WinGame()
     {
-        if(!isGameOver)
+        if (isGameOver || isGameWon) return;
+
         isGameWon = true;
+        StartCoroutine(OnWinMusic());
     }
 
     public void LoseGame()

@@ -133,6 +133,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+--- !u!114 &63130298 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3197302777472318687, guid: 4ba078aebdaa6504691f074f59db4960,
+    type: 3}
+  m_PrefabInstance: {fileID: 3304301473143972450}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1a27f3093904f134f892cbd384b14e50, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MusicManager
 --- !u!1001 &323389053
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -236,6 +248,11 @@ PrefabInstance:
       propertyPath: m_AnchorMax.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 162879780506011380, guid: ef88646550910ee40b49149e7a90d743,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 16
+      objectReference: {fileID: 0}
     - target: {fileID: 398887710929738394, guid: ef88646550910ee40b49149e7a90d743,
         type: 3}
       propertyPath: m_AnchorMax.x
@@ -251,6 +268,11 @@ PrefabInstance:
       propertyPath: camera
       value: 
       objectReference: {fileID: 2035938021}
+    - target: {fileID: 529716881135428798, guid: ef88646550910ee40b49149e7a90d743,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 15.2
+      objectReference: {fileID: 0}
     - target: {fileID: 612108485921667745, guid: ef88646550910ee40b49149e7a90d743,
         type: 3}
       propertyPath: camera
@@ -311,6 +333,11 @@ PrefabInstance:
       propertyPath: camera
       value: 
       objectReference: {fileID: 1615706679}
+    - target: {fileID: 2677728041367490974, guid: ef88646550910ee40b49149e7a90d743,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 16.7
+      objectReference: {fileID: 0}
     - target: {fileID: 3652682676611239524, guid: ef88646550910ee40b49149e7a90d743,
         type: 3}
       propertyPath: m_AnchorMax.x
@@ -320,6 +347,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3966447788488671823, guid: ef88646550910ee40b49149e7a90d743,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 16
       objectReference: {fileID: 0}
     - target: {fileID: 4055398131352858108, guid: ef88646550910ee40b49149e7a90d743,
         type: 3}
@@ -373,13 +405,53 @@ PrefabInstance:
       objectReference: {fileID: 664442815}
     - target: {fileID: 4055398131352858108, guid: ef88646550910ee40b49149e7a90d743,
         type: 3}
+      propertyPath: stageCleared.m_PersistentCalls.m_Calls.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4055398131352858108, guid: ef88646550910ee40b49149e7a90d743,
+        type: 3}
+      propertyPath: stageCleared.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4055398131352858108, guid: ef88646550910ee40b49149e7a90d743,
+        type: 3}
       propertyPath: stageCleared.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 2013853955}
     - target: {fileID: 4055398131352858108, guid: ef88646550910ee40b49149e7a90d743,
         type: 3}
+      propertyPath: stageCleared.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 63130298}
+    - target: {fileID: 4055398131352858108, guid: ef88646550910ee40b49149e7a90d743,
+        type: 3}
+      propertyPath: stageCleared.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4055398131352858108, guid: ef88646550910ee40b49149e7a90d743,
+        type: 3}
       propertyPath: stageCleared.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
       value: WinGame
+      objectReference: {fileID: 0}
+    - target: {fileID: 4055398131352858108, guid: ef88646550910ee40b49149e7a90d743,
+        type: 3}
+      propertyPath: stageCleared.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: FadeOut
+      objectReference: {fileID: 0}
+    - target: {fileID: 4055398131352858108, guid: ef88646550910ee40b49149e7a90d743,
+        type: 3}
+      propertyPath: stageCleared.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
+      value: MusicManager, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 4055398131352858108, guid: ef88646550910ee40b49149e7a90d743,
+        type: 3}
+      propertyPath: stageCleared.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 4500931551546006238, guid: ef88646550910ee40b49149e7a90d743,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 16.9
       objectReference: {fileID: 0}
     - target: {fileID: 4890092240838910796, guid: ef88646550910ee40b49149e7a90d743,
         type: 3}
@@ -431,6 +503,11 @@ PrefabInstance:
       propertyPath: camera
       value: 
       objectReference: {fileID: 2035938021}
+    - target: {fileID: 5876504470794627308, guid: ef88646550910ee40b49149e7a90d743,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 15.9
+      objectReference: {fileID: 0}
     - target: {fileID: 6002549873948944947, guid: ef88646550910ee40b49149e7a90d743,
         type: 3}
       propertyPath: camera
@@ -491,6 +568,11 @@ PrefabInstance:
       propertyPath: camera
       value: 
       objectReference: {fileID: 2035938021}
+    - target: {fileID: 7158061636848268351, guid: ef88646550910ee40b49149e7a90d743,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 16.2
+      objectReference: {fileID: 0}
     - target: {fileID: 7163510110911877384, guid: ef88646550910ee40b49149e7a90d743,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -581,6 +663,11 @@ PrefabInstance:
       propertyPath: camera
       value: 
       objectReference: {fileID: 2035938021}
+    - target: {fileID: 8813239740141780537, guid: ef88646550910ee40b49149e7a90d743,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 15.9
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects:
     - {fileID: 5063082272125360176, guid: ef88646550910ee40b49149e7a90d743, type: 3}
@@ -1722,7 +1809,7 @@ PrefabInstance:
     - target: {fileID: 3899834618249788721, guid: 9dec43af0b15211438eed429d006192f,
         type: 3}
       propertyPath: startingLife
-      value: 1
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 3899834618249788721, guid: 9dec43af0b15211438eed429d006192f,
         type: 3}
@@ -2030,6 +2117,11 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 445624853450475250, guid: e62475377036b614d8cbf9a8c655269b,
+        type: 3}
+      propertyPath: win
+      value: 
+      objectReference: {fileID: 8300000, guid: b4d3cb20c25bae54e999c556d56876b8, type: 3}
     - target: {fileID: 4296265654186043299, guid: e62475377036b614d8cbf9a8c655269b,
         type: 3}
       propertyPath: m_Name
@@ -3697,6 +3789,74 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6674661781082888223}
   m_Mesh: {fileID: -8895994954939191916, guid: 31c4c429d17520447953f097b59d8673, type: 3}
+--- !u!1001 &3304301473143972450
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 2737816943360124154, guid: 4ba078aebdaa6504691f074f59db4960,
+        type: 3}
+      propertyPath: m_Name
+      value: MusicManager
+      objectReference: {fileID: 0}
+    - target: {fileID: 6146518733094040065, guid: 4ba078aebdaa6504691f074f59db4960,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -32.84432
+      objectReference: {fileID: 0}
+    - target: {fileID: 6146518733094040065, guid: 4ba078aebdaa6504691f074f59db4960,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -74.99999
+      objectReference: {fileID: 0}
+    - target: {fileID: 6146518733094040065, guid: 4ba078aebdaa6504691f074f59db4960,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -30.74463
+      objectReference: {fileID: 0}
+    - target: {fileID: 6146518733094040065, guid: 4ba078aebdaa6504691f074f59db4960,
+        type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6146518733094040065, guid: 4ba078aebdaa6504691f074f59db4960,
+        type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6146518733094040065, guid: 4ba078aebdaa6504691f074f59db4960,
+        type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6146518733094040065, guid: 4ba078aebdaa6504691f074f59db4960,
+        type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6146518733094040065, guid: 4ba078aebdaa6504691f074f59db4960,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6146518733094040065, guid: 4ba078aebdaa6504691f074f59db4960,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6146518733094040065, guid: 4ba078aebdaa6504691f074f59db4960,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 4ba078aebdaa6504691f074f59db4960, type: 3}
 --- !u!4 &3312514421887830844
 Transform:
   m_ObjectHideFlags: 0
@@ -6430,3 +6590,4 @@ SceneRoots:
   - {fileID: 1045953319464785509}
   - {fileID: 1721178003}
   - {fileID: 1545372090}
+  - {fileID: 3304301473143972450}
