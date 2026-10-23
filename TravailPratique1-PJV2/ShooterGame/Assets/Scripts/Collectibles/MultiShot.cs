@@ -12,6 +12,7 @@ public class TripleShot : Collectible
     [SerializeField] int boltAmount;
     protected override void ApplyEffects(GameObject player)
     {
+        base.ApplyEffects(player);
         Gun gun = player.GetComponentInChildren<Gun>();
         gun.AddMultiShotTime(effectDuration);
         gun.SetMultishotSpread(spread);

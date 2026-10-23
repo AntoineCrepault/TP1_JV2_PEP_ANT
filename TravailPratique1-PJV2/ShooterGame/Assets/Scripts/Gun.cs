@@ -104,22 +104,23 @@ public class Gun : MonoBehaviour
 
     private void ShootMissile()
     {
-        fireSound.PlayOneShot(SoundManager.Instance.MissileClip);
-
         Missile missile = GetFreeMissile();
         if (missile == null) return;
 
         fireCounter = 1f / missileFireRate;
+
+        fireSound.PlayOneShot(SoundManager.Instance.MissileClip);
+
         missile.Shoot(transform.position,transform.rotation);
         missileAmmo--;
     }
 
     private void ShootBolt()
     {
-        fireSound.PlayOneShot(SoundManager.Instance.ShootClip);
-
         Bullet bullet = GetFreeBullet();
         if (bullet == null) return;
+
+        fireSound.PlayOneShot(SoundManager.Instance.ShootClip);
 
         fireCounter = 1f / currentBoltFirerate;
         bullet.Shoot(transform.position, transform.rotation);
