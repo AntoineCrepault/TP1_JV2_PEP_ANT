@@ -5,6 +5,8 @@ public abstract class Killable : MonoBehaviour
     [SerializeField] protected int startingLife = 1;
 
     [SerializeField] HealthBar healthBar;
+
+    protected AudioSource deathSound;
     protected int life;
     public int contactDamage;
 

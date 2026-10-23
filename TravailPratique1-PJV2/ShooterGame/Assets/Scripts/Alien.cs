@@ -36,6 +36,7 @@ public class Alien : Killable
 
     void Awake()
     {
+        deathSound = GetComponent<AudioSource>();
         rb = GetComponent<Rigidbody>();
         collider = GetComponent<Collider>();
         agent = GetComponent<NavMeshAgent>();
@@ -170,6 +171,7 @@ public class Alien : Killable
     protected override void OnDeath()
     {
         alienDied.Invoke(transform);
+        deathSound.Play();
         StartCoroutine(DeathEffect());
     }
 
