@@ -33,6 +33,7 @@ public class GameManager : MonoBehaviour
             }
         }
 
+        Debug.Log($"Update on: {gameObject.name}, ID: {GetEntityId()} | Game Over: {isGameOver}");
         if (isGameOver && !isGamePaused)
         {
             gameOverOverlay.SetActive(true);
@@ -54,8 +55,12 @@ public class GameManager : MonoBehaviour
 
     public void LoseGame()
     {
+        Debug.Log($"LoseGame called on: {gameObject.name}, ID: {GetEntityId()}");
         if (!isGameWon)
+        {
             isGameOver = true;
+        }
+
     }
 
     public void PauseGame()
