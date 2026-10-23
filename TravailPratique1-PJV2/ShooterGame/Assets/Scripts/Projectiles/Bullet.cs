@@ -14,7 +14,6 @@ public class Bullet : Projectile
     protected override void Awake()
     {
         base.Awake();
-
         bulletRenderer = GetComponent<Renderer>();
         bulletMaterial = bulletRenderer.material;
     }

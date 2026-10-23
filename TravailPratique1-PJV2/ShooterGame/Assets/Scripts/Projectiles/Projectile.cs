@@ -5,7 +5,6 @@ public abstract class Projectile : MonoBehaviour
 {
     protected Rigidbody rb;
     protected Vector3 originalScale;
-
     protected bool hit;
 
     [SerializeField] private float shootingForce = 2f;

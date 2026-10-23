@@ -35,7 +35,8 @@ public class PlayerMovement : MonoBehaviour
         moveValue = moveAction.ReadValue<Vector2>();
         BuildSurfaceMovement();
         BuildVerticalMovement();
-        characterController.Move(direction);
+        if(characterController.enabled == true)
+            characterController.Move(direction);
     }
 
     private void BuildSurfaceMovement()

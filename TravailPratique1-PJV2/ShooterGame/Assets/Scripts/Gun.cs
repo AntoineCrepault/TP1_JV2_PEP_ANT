@@ -31,8 +31,10 @@ public class Gun : MonoBehaviour
     private Bullet[] bullets;
     private Missile[] missiles;
     private List<Bullet> multishotBullets = new List<Bullet>();
+    protected AudioSource fireSound;
     void Start()
     {
+        fireSound = GetComponent<AudioSource>();
         attackAction = InputSystem.actions.FindAction("Attack");
         missileAction = InputSystem.actions.FindAction("Missile");
 
@@ -102,6 +104,8 @@ public class Gun : MonoBehaviour
 
     private void ShootMissile()
     {
+        fireSound.PlayOneShot(SoundManager.Instance.MissileClip);
+
         Missile missile = GetFreeMissile();
         if (missile == null) return;
 
@@ -112,6 +116,8 @@ public class Gun : MonoBehaviour
 
     private void ShootBolt()
     {
+        fireSound.PlayOneShot(SoundManager.Instance.ShootClip);
+
         Bullet bullet = GetFreeBullet();
         if (bullet == null) return;
 
@@ -145,6 +151,8 @@ public class Gun : MonoBehaviour
         float trueSpread = 2 * multiShotSpread;
         Quaternion startAngle = transform.rotation * Quaternion.Euler(0, -multiShotSpread, 0); 
         int trueSpreadDivider = multiShotAmount - 1;
+
+        fireSound.PlayOneShot(SoundManager.Instance.PowerShotClip);
 
         for (int i = 0; i < multiShotAmount; i++) { 
             Quaternion newAngle = startAngle * Quaternion.Euler(0, (i* trueSpread/trueSpreadDivider), 0);
